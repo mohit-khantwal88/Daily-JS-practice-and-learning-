@@ -1,12 +1,5 @@
-function calculateTotal(price,deliveryCharge){
-     return price + deliveryCharge;
+let div = document.querySelector("#hihi");
+
+div.onmouseover = () => {
+    console.log("you are inside the div");
 }
-
-const applyDiscount = (totalbill)=> totalbill * 0.9;
-
- const calculateresult = calculateTotal(500,50);
- 
-  const finalbill = applyDiscount(calculateresult); 
-
-  console.log(finalbill);
-
