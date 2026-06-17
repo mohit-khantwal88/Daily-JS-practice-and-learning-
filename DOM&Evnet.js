@@ -14,3 +14,8 @@ button1.onclick = () => {
 button2.onclick = () =>{
 extrainfo.innerHTML = ("<h3>Badhai Ho!</h3><p>Profile update ho gayi hai.</p>");
 }
+
+
+// practice 
+// alert( Infinity );
+// alert( 1 / 0 ); 
