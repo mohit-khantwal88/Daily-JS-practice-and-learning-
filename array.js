@@ -56,3 +56,7 @@ let infahrenheit = celsius.map((C)=>{
 })
 console.log(`celsius ${celsius} in Fahrenheit ${infahrenheit}`);
 
+
+
+
+
