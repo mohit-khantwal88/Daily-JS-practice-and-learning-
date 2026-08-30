@@ -1,62 +1,139 @@
-/*For a given array with marks of students -> [85, 97, 44, 37, 76, 60]
-Find the average marks of the entire class..*/
-
-let sum = 0;
-let marks = [85, 97, 44, 37, 76, 60];
-
-for( let mark of marks){
-     sum += mark;
-     
-};
-
-console.log(`avg marks of class ${sum/marks.length}`);
 
 
-/*For a given array with prices of 5 items -> [250, 645, 300, 900, 50]
-All items have an offer of 10% OFF on them. Change the array to store final price after
-applying offer */
+// Practice with Gemini bsic to advanced leval .
 
-let items = [250, 645, 300, 900, 50];
+const names = ["alice", "bob", "charlie", "danielle"];
 
-let discountedPrice = items.map((price)=>{
-    return price * 0.9;
-})
-
-console.log(`discountedPrice after 10% off ${discountedPrice}`);
-
-
-/* Task: You have an array representing the base prices of 4 products: [100, 500, 1200, 250]. An 18% GST needs to be added to each item. Modify the array so that each element stores its final price (Base Price + 18% GST).*/
-
-
-let products = [100, 500, 1200, 250];
-let discount = products.map((GST)=>{
-return  GST * 1.18 ;
+names.forEach((naam) => {
+    let capitalized = naam[0].toUpperCase() + naam.slice(1);
+    console.log(capitalized);
 });
-console.log (`price after 18% GST ${discount}`);
 
 
+// practice question 2 
 
-/* Practice Problem 2: Currency Conversion (USD to INR)Task: Given an array of item prices in US Dollars: [10, 25, 50, 100]. Convert every price into Indian Rupees (assume $1\text{ USD} = 83\text{ INR}$) and store the converted values back in the array. */
+const prices = [19.99, 4.5, 120.0, 15.25];
 
-let Dollars = [10, 25, 50, 100];
-let inINR = Dollars.map((INR)=>{
-    return INR * 83;
+let totalPrice = 0;
+prices.forEach((price,idx)=>{
+    totalPrice += price;
+    console.log(`item ${idx + 1}: $${price}`)
 })
-console.log(`Dollers ${Dollars} in INR ${inINR}`);
+console.log(`total price is ${totalPrice}`)
 
 
 
-/*You have recorded temperatures in Celsius: [0, 20, 30, 37, 100]. Convert all temperatures into Fahrenheit using the formula: $F = (C \times 1.8) + 32$, and store the new values in the array. */
+// Practice qustion 3 
+
+const users = [
+  { id: 1, name: "Sam", isActive: false },
+  { id: 2, name: "Alex", isActive: true },
+  { id: 3, name: "Taylor", isActive: false }
+];
 
 
-let celsius =  [0, 20, 30, 37, 100];
+users.forEach((user,idx,arr)=>{
+    arr[idx].isActive = true;
+    arr[idx].lastupdated = Date.now();
+});
+console.log(users);
 
-let infahrenheit = celsius.map((C)=>{
-    return  C * 1.8 + 32;
+// prectice question 4 
+
+const transactions = [
+  "groceries", "dining", "groceries", "utilities", 
+  "dining", "groceries", "transport"
+];
+
+
+let counts = {};
+transactions.forEach((item , idx)=>{
+
 })
-console.log(`celsius ${celsius} in Fahrenheit ${infahrenheit}`);
 
 
 
 
+// map practice 
 
+const numbers = [2, 5, 8, 10];
+
+let tripeld = numbers.map((num)=>{
+    return num * 3;
+})
+console.log(tripeld);
+
+
+// map question 2 
+
+const users = [
+  { id: 101, username: "rahul" },
+  { id: 102, username: "priya" },
+  { id: 103, username: "amit" }
+];
+
+
+let userTags = users.map((val)=>{
+    return `@${val.username}#${val.id}`
+});
+console.log(userTags);
+
+
+
+// Practice question 3 
+
+const products = [
+  { name: "Notebook", price: 50 },
+  { name: "Pen", price: 10 },
+  { name: "Bag", price: 400 }
+];
+
+let updatedProducts = products.map((item)=>{
+   return {
+    name : item.name,
+    price : item.price * 1.18
+   };
+});
+
+console.log(updatedProducts);
+
+
+
+//filter question prectice with gemini
+//question one is here 
+
+const transactions = [450, -120, 80, -30, 990, -5];
+
+const positiveTransactions = transactions.filter((val)=>{
+return val >= 0;
+});
+
+console.log(positiveTransactions);
+
+// Pracite question 2 
+
+const inventory = [
+  { name: "Mechanical Keyboard", price: 95, inStock: true },
+  { name: "Gaming Mouse", price: 45, inStock: true },
+  { name: "USB-C Cable", price: 15, inStock: false },
+  { name: "4K Monitor", price: 320, inStock: true },
+  { name: "Desk Mat", price: 25, inStock: false }
+];
+
+const premiumAvailableItems = inventory.filter((item)=>{
+       return item.inStock === true && item.price >= 50;
+})
+
+console.log(premiumAvailableItems)
+
+
+// practice for reduce 
+// pracitce question one 
+
+const cartPrices = [25, 40, 15, 120];
+
+const totalBill = cartPrices.reduce((acc,cur)=>{
+   return  acc + cur;
+},0);
+
+console.log(totalBill);
